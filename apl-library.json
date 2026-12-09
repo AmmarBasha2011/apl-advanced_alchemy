@@ -3,7 +3,7 @@
  "package": "advanced_alchemy",
  "version": "1.0.0",
  "title": "مكتبة advanced_alchemy للغة APL",
- "description": "مكتبة advanced_alchemy للغة APL. كلمات عربية للغة APL تلف حزمة advanced_alchemy.",
+ "description": "أساسات جاهزة على SQLAlchemy بأسماء عربية: موديلات بمعرّفات UUID وسجلات تدقيق، واستعلامات.",
  "entry": "advanced_alchemy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
