@@ -1,20 +1,20 @@
 {
-  "name": "advanced_alchemy",
-  "package": "advanced_alchemy",
-  "version": "1.0.0",
-  "title": "مكتبة advanced_alchemy — مكتبة advanced_alchemy للغة APL للغة APL",
-  "description": "مكتبة advanced_alchemy للغة APL. كلمات عربية للغة APL تلف حزمة advanced_alchemy.",
-  "entry": "advanced_alchemy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "advanced_alchemy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "advanced_alchemy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-advanced_alchemy"
+ "name": "advanced_alchemy",
+ "package": "advanced_alchemy",
+ "version": "1.0.0",
+ "title": "مكتبة advanced_alchemy للغة APL",
+ "description": "مكتبة advanced_alchemy للغة APL. كلمات عربية للغة APL تلف حزمة advanced_alchemy.",
+ "entry": "advanced_alchemy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "advanced_alchemy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "advanced_alchemy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-advanced_alchemy"
 }
